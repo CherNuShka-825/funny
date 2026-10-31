@@ -1,0 +1,10 @@
+f(n: int) returns r: int uses i: int {
+    r = 0;
+    i = 0;
+    while (i < n) invariant i >= 0 {
+        if (i == 2) r = r + 1;
+        else r = r + 2;
+        i = i + 1;
+    }
+    assert r >= 0;
+}

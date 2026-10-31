@@ -1,0 +1,427 @@
+{
+  "ast": {
+    "type": "Program",
+    "pos": {
+      "line": 1,
+      "column": 1,
+      "offset": 0
+    },
+    "declarations": [
+      {
+        "type": "Formula",
+        "pos": {
+          "line": 1,
+          "column": 1,
+          "offset": 0
+        },
+        "name": "Nonneg",
+        "params": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 8,
+              "offset": 7
+            },
+            "name": "x",
+            "annotation": "int"
+          }
+        ],
+        "predicate": {
+          "type": "Binary",
+          "pos": {
+            "line": 1,
+            "column": 19,
+            "offset": 18
+          },
+          "operator": ">=",
+          "left": {
+            "type": "Identifier",
+            "pos": {
+              "line": 1,
+              "column": 19,
+              "offset": 18
+            },
+            "name": "x"
+          },
+          "right": {
+            "type": "Int",
+            "pos": {
+              "line": 1,
+              "column": 24,
+              "offset": 23
+            },
+            "value": 0
+          }
+        }
+      },
+      {
+        "type": "Function",
+        "pos": {
+          "line": 2,
+          "column": 1,
+          "offset": 26
+        },
+        "name": "isok",
+        "params": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 2,
+              "column": 6,
+              "offset": 31
+            },
+            "name": "n",
+            "annotation": "int"
+          }
+        ],
+        "returns": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 4,
+              "column": 9,
+              "offset": 66
+            },
+            "name": "r",
+            "annotation": "int"
+          }
+        ],
+        "requires": [
+          {
+            "type": "Contract",
+            "pos": {
+              "line": 3,
+              "column": 1,
+              "offset": 39
+            },
+            "expression": {
+              "type": "FormulaRef",
+              "pos": {
+                "line": 3,
+                "column": 10,
+                "offset": 48
+              },
+              "name": "Nonneg",
+              "args": [
+                {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 3,
+                    "column": 17,
+                    "offset": 55
+                  },
+                  "name": "n"
+                }
+              ]
+            }
+          }
+        ],
+        "ensures": [
+          {
+            "type": "Contract",
+            "pos": {
+              "line": 5,
+              "column": 1,
+              "offset": 73
+            },
+            "expression": {
+              "type": "Quantifier",
+              "pos": {
+                "line": 5,
+                "column": 9,
+                "offset": 81
+              },
+              "quantifier": "forall",
+              "variable": {
+                "type": "Parameter",
+                "pos": {
+                  "line": 5,
+                  "column": 16,
+                  "offset": 88
+                },
+                "name": "x",
+                "annotation": "int"
+              },
+              "predicate": {
+                "type": "Binary",
+                "pos": {
+                  "line": 5,
+                  "column": 25,
+                  "offset": 97
+                },
+                "operator": ">=",
+                "left": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 5,
+                    "column": 25,
+                    "offset": 97
+                  },
+                  "name": "x"
+                },
+                "right": {
+                  "type": "Int",
+                  "pos": {
+                    "line": 5,
+                    "column": 30,
+                    "offset": 102
+                  },
+                  "value": 0
+                }
+              }
+            }
+          }
+        ],
+        "locals": [],
+        "body": {
+          "type": "Block",
+          "pos": {
+            "line": 6,
+            "column": 1,
+            "offset": 105
+          },
+          "statements": [
+            {
+              "type": "Assign",
+              "pos": {
+                "line": 7,
+                "column": 5,
+                "offset": 111
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 7,
+                  "column": 5,
+                  "offset": 111
+                },
+                "name": "r"
+              },
+              "value": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 7,
+                  "column": 9,
+                  "offset": 115
+                },
+                "name": "n"
+              },
+              "original_target": null
+            }
+          ]
+        }
+      }
+    ],
+    "functions": [
+      {
+        "type": "Function",
+        "pos": {
+          "line": 2,
+          "column": 1,
+          "offset": 26
+        },
+        "name": "isok",
+        "params": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 2,
+              "column": 6,
+              "offset": 31
+            },
+            "name": "n",
+            "annotation": "int"
+          }
+        ],
+        "returns": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 4,
+              "column": 9,
+              "offset": 66
+            },
+            "name": "r",
+            "annotation": "int"
+          }
+        ],
+        "requires": [
+          {
+            "type": "Contract",
+            "pos": {
+              "line": 3,
+              "column": 1,
+              "offset": 39
+            },
+            "expression": {
+              "type": "FormulaRef",
+              "pos": {
+                "line": 3,
+                "column": 10,
+                "offset": 48
+              },
+              "name": "Nonneg",
+              "args": [
+                {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 3,
+                    "column": 17,
+                    "offset": 55
+                  },
+                  "name": "n"
+                }
+              ]
+            }
+          }
+        ],
+        "ensures": [
+          {
+            "type": "Contract",
+            "pos": {
+              "line": 5,
+              "column": 1,
+              "offset": 73
+            },
+            "expression": {
+              "type": "Quantifier",
+              "pos": {
+                "line": 5,
+                "column": 9,
+                "offset": 81
+              },
+              "quantifier": "forall",
+              "variable": {
+                "type": "Parameter",
+                "pos": {
+                  "line": 5,
+                  "column": 16,
+                  "offset": 88
+                },
+                "name": "x",
+                "annotation": "int"
+              },
+              "predicate": {
+                "type": "Binary",
+                "pos": {
+                  "line": 5,
+                  "column": 25,
+                  "offset": 97
+                },
+                "operator": ">=",
+                "left": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 5,
+                    "column": 25,
+                    "offset": 97
+                  },
+                  "name": "x"
+                },
+                "right": {
+                  "type": "Int",
+                  "pos": {
+                    "line": 5,
+                    "column": 30,
+                    "offset": 102
+                  },
+                  "value": 0
+                }
+              }
+            }
+          }
+        ],
+        "locals": [],
+        "body": {
+          "type": "Block",
+          "pos": {
+            "line": 6,
+            "column": 1,
+            "offset": 105
+          },
+          "statements": [
+            {
+              "type": "Assign",
+              "pos": {
+                "line": 7,
+                "column": 5,
+                "offset": 111
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 7,
+                  "column": 5,
+                  "offset": 111
+                },
+                "name": "r"
+              },
+              "value": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 7,
+                  "column": 9,
+                  "offset": 115
+                },
+                "name": "n"
+              },
+              "original_target": null
+            }
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "type": "Formula",
+        "pos": {
+          "line": 1,
+          "column": 1,
+          "offset": 0
+        },
+        "name": "Nonneg",
+        "params": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 8,
+              "offset": 7
+            },
+            "name": "x",
+            "annotation": "int"
+          }
+        ],
+        "predicate": {
+          "type": "Binary",
+          "pos": {
+            "line": 1,
+            "column": 19,
+            "offset": 18
+          },
+          "operator": ">=",
+          "left": {
+            "type": "Identifier",
+            "pos": {
+              "line": 1,
+              "column": 19,
+              "offset": 18
+            },
+            "name": "x"
+          },
+          "right": {
+            "type": "Int",
+            "pos": {
+              "line": 1,
+              "column": 24,
+              "offset": 23
+            },
+            "value": 0
+          }
+        }
+      }
+    ]
+  },
+  "errors": []
+}

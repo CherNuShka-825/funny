@@ -1,0 +1,149 @@
+{
+  "ast": {
+    "type": "Program",
+    "pos": {
+      "line": 1,
+      "column": 1,
+      "offset": 0
+    },
+    "declarations": [
+      {
+        "type": "Function",
+        "pos": {
+          "line": 1,
+          "column": 1,
+          "offset": 0
+        },
+        "name": "f",
+        "params": [],
+        "returns": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 13,
+              "offset": 12
+            },
+            "name": "r",
+            "annotation": "int"
+          }
+        ],
+        "requires": [],
+        "ensures": [],
+        "locals": [],
+        "body": {
+          "type": "Block",
+          "pos": {
+            "line": 1,
+            "column": 20,
+            "offset": 19
+          },
+          "statements": [
+            {
+              "type": "Assign",
+              "pos": {
+                "line": 1,
+                "column": 30,
+                "offset": 29
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 1,
+                  "column": 30,
+                  "offset": 29
+                },
+                "name": "r"
+              },
+              "value": {
+                "type": "Int",
+                "pos": {
+                  "line": 1,
+                  "column": 34,
+                  "offset": 33
+                },
+                "value": 3
+              },
+              "original_target": null
+            }
+          ]
+        }
+      }
+    ],
+    "functions": [
+      {
+        "type": "Function",
+        "pos": {
+          "line": 1,
+          "column": 1,
+          "offset": 0
+        },
+        "name": "f",
+        "params": [],
+        "returns": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 13,
+              "offset": 12
+            },
+            "name": "r",
+            "annotation": "int"
+          }
+        ],
+        "requires": [],
+        "ensures": [],
+        "locals": [],
+        "body": {
+          "type": "Block",
+          "pos": {
+            "line": 1,
+            "column": 20,
+            "offset": 19
+          },
+          "statements": [
+            {
+              "type": "Assign",
+              "pos": {
+                "line": 1,
+                "column": 30,
+                "offset": 29
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 1,
+                  "column": 30,
+                  "offset": 29
+                },
+                "name": "r"
+              },
+              "value": {
+                "type": "Int",
+                "pos": {
+                  "line": 1,
+                  "column": 34,
+                  "offset": 33
+                },
+                "value": 3
+              },
+              "original_target": null
+            }
+          ]
+        }
+      }
+    ],
+    "formulas": []
+  },
+  "errors": [
+    {
+      "message": "expected ASSIGN, found '==' (EQ)",
+      "pos": {
+        "line": 1,
+        "column": 24,
+        "offset": 23
+      }
+    }
+  ]
+}

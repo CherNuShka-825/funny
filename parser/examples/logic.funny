@@ -1,0 +1,12 @@
+nonnegative(x: int) => x >= 0;
+allnonnegative(a: int[]) => forall(i: int | i >= 0 and i < length(a));
+
+check(a: int[], n: int)
+requires nonnegative(n)
+returns r: int
+ensures r >= 0
+{
+    r = 0;
+    if (n == 0 or n > 0 -> true) r = n;
+    else r = 0;
+}

@@ -1,0 +1,10 @@
+setitem(a: int[], i: int, v: int)
+requires i >= 0
+returns r: int[]
+ensures length(r) == length(a)
+{
+    a[i] = v;
+    r = a;
+    if (i < length(a)) assume true;
+    else assert false;
+}

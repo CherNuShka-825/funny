@@ -1,0 +1,23 @@
+{
+  "ast": {
+    "type": "Program",
+    "pos": {
+      "line": 1,
+      "column": 1,
+      "offset": 0
+    },
+    "declarations": [],
+    "functions": [],
+    "formulas": []
+  },
+  "errors": [
+    {
+      "message": "empty input: expected function or formula declaration",
+      "pos": {
+        "line": 1,
+        "column": 1,
+        "offset": 0
+      }
+    }
+  ]
+}

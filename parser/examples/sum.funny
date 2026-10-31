@@ -1,0 +1,14 @@
+sum(a: int[], n: int)
+requires n >= 0
+returns r: int
+ensures r >= 0
+uses i: int
+{
+    r = 0;
+    i = 0;
+    while (i < n) invariant i >= 0 {
+        r = r + a[i];
+        i = i + 1;
+    }
+    assert r >= 0;
+}

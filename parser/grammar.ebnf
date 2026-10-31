@@ -1,0 +1,40 @@
+Program       = Declaration, { Declaration }, EOF ;
+Declaration   = IDENT, "(", [ Formals ], ")", DeclarationTail ;
+DeclarationTail = "=>", Predicate, ";" | FunctionTail ;
+FunctionTail  = [ "requires", Predicate ], "returns", Formal, { ",", Formal },
+                [ "ensures", Predicate ], [ "uses", Local, { ",", Local } ], Statement ;
+Formals       = Formal, { ",", Formal } ;
+Formal        = IDENT, ":", Type ;
+Local         = IDENT, [ ":", Type ] ;
+Type          = ( "int" | "bool" ), [ "[", "]" ] ;
+
+Statement     = Block | Assignment | If | While | Assert | Assume ;
+Block         = "{", { Statement }, "}" ;
+Assignment    = IDENT, AssignmentRest ;
+AssignmentRest= { "[", Expr, "]" }, "=", Expr, ";"
+              | ",", IDENT, { ",", IDENT }, "=", Call, ";" ;
+If            = "if", "(", Condition, ")", Statement, [ "else", Statement ] ;
+While         = "while", "(", Condition, ")", [ "invariant", Predicate ], Statement ;
+Assert        = "assert", Predicate, ";" ;
+Assume        = "assume", Predicate, ";" ;
+Call          = IDENT, "(", [ Args ], ")" ;
+Args          = Expr, { ",", Expr } ;
+
+
+Expr          = Add ;
+Condition     = General ;
+Predicate     = General ;
+General       = Implication ;
+Implication   = Or, [ "->", Implication ] ;
+Or            = And, { "or", And } ;
+And           = NotExpr, { "and", NotExpr } ;
+NotExpr       = "not", NotExpr | Quantifier | Compare ;
+Quantifier    = ( "forall" | "exists" ), "(", Formal, "|", Predicate, ")" ;
+Compare       = Add, [ ( "==" | "!=" | ">=" | "<=" | ">" | "<" ), Add ] ;
+Add           = Mul, { ( "+" | "-" ), Mul } ;
+Mul           = Unary, { ( "*" | "/" ), Unary } ;
+Unary         = "-", Unary | Postfix ;
+Postfix       = Atom, { "(", [ Args ], ")" | "[", Expr, "]" } ;
+Atom          = INT | IDENT | "true" | "false"
+              | "length", "(", Expr, ")"
+              | "(", General, ")" ;

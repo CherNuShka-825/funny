@@ -1,0 +1,7 @@
+sum(a: int, b: int)
+requires a >= 0
+returns r: int
+ensures r >= 0
+{
+    r = a + b * 2;
+}

@@ -1,0 +1,115 @@
+{
+  "ast": {
+    "type": "Program",
+    "pos": {
+      "line": 1,
+      "column": 1,
+      "offset": 0
+    },
+    "declarations": [
+      {
+        "type": "Function",
+        "pos": {
+          "line": 1,
+          "column": 1,
+          "offset": 0
+        },
+        "name": "f",
+        "params": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 3,
+              "offset": 2
+            },
+            "name": "x",
+            "annotation": "int"
+          }
+        ],
+        "returns": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 19,
+              "offset": 18
+            },
+            "name": "r",
+            "annotation": "int"
+          }
+        ],
+        "requires": [],
+        "ensures": [],
+        "locals": [],
+        "body": {
+          "type": "Block",
+          "pos": {
+            "line": 1,
+            "column": 26,
+            "offset": 25
+          },
+          "statements": []
+        }
+      }
+    ],
+    "functions": [
+      {
+        "type": "Function",
+        "pos": {
+          "line": 1,
+          "column": 1,
+          "offset": 0
+        },
+        "name": "f",
+        "params": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 3,
+              "offset": 2
+            },
+            "name": "x",
+            "annotation": "int"
+          }
+        ],
+        "returns": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 19,
+              "offset": 18
+            },
+            "name": "r",
+            "annotation": "int"
+          }
+        ],
+        "requires": [],
+        "ensures": [],
+        "locals": [],
+        "body": {
+          "type": "Block",
+          "pos": {
+            "line": 1,
+            "column": 26,
+            "offset": 25
+          },
+          "statements": []
+        }
+      }
+    ],
+    "formulas": []
+  },
+  "errors": [
+    {
+      "message": "expected RPAREN, found ';' (SEMICOLON)",
+      "pos": {
+        "line": 1,
+        "column": 38,
+        "offset": 37
+      }
+    }
+  ]
+}

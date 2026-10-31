@@ -1,0 +1,2 @@
+f( returns r: int { }
+g() returns y: int { y = 1; }

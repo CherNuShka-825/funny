@@ -1,0 +1,374 @@
+{
+  "ast": {
+    "type": "Program",
+    "pos": {
+      "line": 1,
+      "column": 1,
+      "offset": 0
+    },
+    "declarations": [
+      {
+        "type": "Function",
+        "pos": {
+          "line": 1,
+          "column": 1,
+          "offset": 0
+        },
+        "name": "update",
+        "params": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 8,
+              "offset": 7
+            },
+            "name": "a",
+            "annotation": "int[]"
+          },
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 18,
+              "offset": 17
+            },
+            "name": "i",
+            "annotation": "int"
+          },
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 26,
+              "offset": 25
+            },
+            "name": "v",
+            "annotation": "int"
+          }
+        ],
+        "returns": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 42,
+              "offset": 41
+            },
+            "name": "r",
+            "annotation": "int"
+          }
+        ],
+        "requires": [],
+        "ensures": [],
+        "locals": [],
+        "body": {
+          "type": "Block",
+          "pos": {
+            "line": 1,
+            "column": 49,
+            "offset": 48
+          },
+          "statements": [
+            {
+              "type": "Assign",
+              "pos": {
+                "line": 2,
+                "column": 5,
+                "offset": 54
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 2,
+                  "column": 5,
+                  "offset": 54
+                },
+                "name": "a"
+              },
+              "value": {
+                "type": "ArrayUpdate",
+                "pos": {
+                  "line": 2,
+                  "column": 5,
+                  "offset": 54
+                },
+                "array": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 5,
+                    "offset": 54
+                  },
+                  "name": "a"
+                },
+                "index": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 7,
+                    "offset": 56
+                  },
+                  "name": "i"
+                },
+                "value": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 12,
+                    "offset": 61
+                  },
+                  "name": "v"
+                }
+              },
+              "original_target": {
+                "type": "Index",
+                "pos": {
+                  "line": 2,
+                  "column": 5,
+                  "offset": 54
+                },
+                "array": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 5,
+                    "offset": 54
+                  },
+                  "name": "a"
+                },
+                "index": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 7,
+                    "offset": 56
+                  },
+                  "name": "i"
+                }
+              }
+            },
+            {
+              "type": "Assign",
+              "pos": {
+                "line": 3,
+                "column": 5,
+                "offset": 68
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 3,
+                  "column": 5,
+                  "offset": 68
+                },
+                "name": "r"
+              },
+              "value": {
+                "type": "Length",
+                "pos": {
+                  "line": 3,
+                  "column": 9,
+                  "offset": 72
+                },
+                "array": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 3,
+                    "column": 16,
+                    "offset": 79
+                  },
+                  "name": "a"
+                }
+              },
+              "original_target": null
+            }
+          ]
+        }
+      }
+    ],
+    "functions": [
+      {
+        "type": "Function",
+        "pos": {
+          "line": 1,
+          "column": 1,
+          "offset": 0
+        },
+        "name": "update",
+        "params": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 8,
+              "offset": 7
+            },
+            "name": "a",
+            "annotation": "int[]"
+          },
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 18,
+              "offset": 17
+            },
+            "name": "i",
+            "annotation": "int"
+          },
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 26,
+              "offset": 25
+            },
+            "name": "v",
+            "annotation": "int"
+          }
+        ],
+        "returns": [
+          {
+            "type": "Parameter",
+            "pos": {
+              "line": 1,
+              "column": 42,
+              "offset": 41
+            },
+            "name": "r",
+            "annotation": "int"
+          }
+        ],
+        "requires": [],
+        "ensures": [],
+        "locals": [],
+        "body": {
+          "type": "Block",
+          "pos": {
+            "line": 1,
+            "column": 49,
+            "offset": 48
+          },
+          "statements": [
+            {
+              "type": "Assign",
+              "pos": {
+                "line": 2,
+                "column": 5,
+                "offset": 54
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 2,
+                  "column": 5,
+                  "offset": 54
+                },
+                "name": "a"
+              },
+              "value": {
+                "type": "ArrayUpdate",
+                "pos": {
+                  "line": 2,
+                  "column": 5,
+                  "offset": 54
+                },
+                "array": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 5,
+                    "offset": 54
+                  },
+                  "name": "a"
+                },
+                "index": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 7,
+                    "offset": 56
+                  },
+                  "name": "i"
+                },
+                "value": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 12,
+                    "offset": 61
+                  },
+                  "name": "v"
+                }
+              },
+              "original_target": {
+                "type": "Index",
+                "pos": {
+                  "line": 2,
+                  "column": 5,
+                  "offset": 54
+                },
+                "array": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 5,
+                    "offset": 54
+                  },
+                  "name": "a"
+                },
+                "index": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 2,
+                    "column": 7,
+                    "offset": 56
+                  },
+                  "name": "i"
+                }
+              }
+            },
+            {
+              "type": "Assign",
+              "pos": {
+                "line": 3,
+                "column": 5,
+                "offset": 68
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 3,
+                  "column": 5,
+                  "offset": 68
+                },
+                "name": "r"
+              },
+              "value": {
+                "type": "Length",
+                "pos": {
+                  "line": 3,
+                  "column": 9,
+                  "offset": 72
+                },
+                "array": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 3,
+                    "column": 16,
+                    "offset": 79
+                  },
+                  "name": "a"
+                }
+              },
+              "original_target": null
+            }
+          ]
+        }
+      }
+    ],
+    "formulas": []
+  },
+  "errors": []
+}

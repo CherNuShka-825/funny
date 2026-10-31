@@ -1,0 +1,8 @@
+Nonneg(x: int) => x >= 0;
+isok(n: int)
+requires Nonneg(n)
+returns r: int
+ensures forall(x: int | x >= 0)
+{
+    r = n;
+}

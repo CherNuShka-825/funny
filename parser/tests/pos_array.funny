@@ -1,0 +1,4 @@
+update(a: int[], i: int, v: int) returns r: int {
+    a[i] = v;
+    r = length(a);
+}
