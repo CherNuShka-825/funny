@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "array indexing: expected an array, got int",
+    "pos": {
+      "line": 1,
+      "column": 32,
+      "offset": 31
+    }
+  }
+]

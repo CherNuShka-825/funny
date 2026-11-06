@@ -1,0 +1,1 @@
+function f(x: int) returns r: int { while (x) r = 1; }

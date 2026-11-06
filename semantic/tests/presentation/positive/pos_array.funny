@@ -1,0 +1,5 @@
+function get(a: array<int>, i: int) returns r: int {
+    var copy: array<int> = a;
+    copy[i] = 42;
+    r = copy[i];
+}

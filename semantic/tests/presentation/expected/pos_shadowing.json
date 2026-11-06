@@ -1,0 +1,479 @@
+{
+  "type": "Program",
+  "pos": {
+    "line": 1,
+    "column": 1,
+    "offset": 0
+  },
+  "declarations": [
+    {
+      "type": "Function",
+      "pos": {
+        "line": 1,
+        "column": 10,
+        "offset": 9
+      },
+      "name": "f",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 12,
+            "offset": 11
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 28,
+            "offset": 27
+          },
+          "name": "r",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [],
+      "ensures": [],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 1,
+          "column": 35,
+          "offset": 34
+        },
+        "statements": [
+          {
+            "type": "VarDecl",
+            "pos": {
+              "line": 2,
+              "column": 5,
+              "offset": 40
+            },
+            "name": "x",
+            "annotation": "int",
+            "declaration_pos": {
+              "line": 2,
+              "column": 9,
+              "offset": 44
+            },
+            "value": {
+              "type": "Int",
+              "pos": {
+                "line": 2,
+                "column": 18,
+                "offset": 53
+              },
+              "value": 3,
+              "inferred_type": "int"
+            },
+            "inferred_type": "int",
+            "scope_id": 2,
+            "symbol_kind": "local"
+          },
+          {
+            "type": "Block",
+            "pos": {
+              "line": 3,
+              "column": 5,
+              "offset": 60
+            },
+            "statements": [
+              {
+                "type": "VarDecl",
+                "pos": {
+                  "line": 4,
+                  "column": 9,
+                  "offset": 70
+                },
+                "name": "x",
+                "annotation": "bool",
+                "declaration_pos": {
+                  "line": 4,
+                  "column": 13,
+                  "offset": 74
+                },
+                "value": {
+                  "type": "Bool",
+                  "pos": {
+                    "line": 4,
+                    "column": 23,
+                    "offset": 84
+                  },
+                  "value": true,
+                  "inferred_type": "bool"
+                },
+                "inferred_type": "bool",
+                "scope_id": 3,
+                "symbol_kind": "local"
+              },
+              {
+                "type": "If",
+                "pos": {
+                  "line": 5,
+                  "column": 9,
+                  "offset": 98
+                },
+                "condition": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 5,
+                    "column": 13,
+                    "offset": 102
+                  },
+                  "name": "x",
+                  "inferred_type": "bool",
+                  "resolved_symbol": {
+                    "name": "x",
+                    "kind": "local",
+                    "scope_id": 3
+                  }
+                },
+                "then": {
+                  "type": "Assign",
+                  "pos": {
+                    "line": 5,
+                    "column": 16,
+                    "offset": 105
+                  },
+                  "target": {
+                    "type": "Identifier",
+                    "pos": {
+                      "line": 5,
+                      "column": 16,
+                      "offset": 105
+                    },
+                    "name": "r",
+                    "inferred_type": "int",
+                    "resolved_symbol": {
+                      "name": "r",
+                      "kind": "return",
+                      "scope_id": 1
+                    }
+                  },
+                  "value": {
+                    "type": "Identifier",
+                    "pos": {
+                      "line": 5,
+                      "column": 20,
+                      "offset": 109
+                    },
+                    "name": "n",
+                    "inferred_type": "int",
+                    "resolved_symbol": {
+                      "name": "n",
+                      "kind": "parameter",
+                      "scope_id": 1
+                    }
+                  },
+                  "original_target": null
+                },
+                "otherwise": null
+              }
+            ]
+          },
+          {
+            "type": "Assign",
+            "pos": {
+              "line": 7,
+              "column": 5,
+              "offset": 122
+            },
+            "target": {
+              "type": "Identifier",
+              "pos": {
+                "line": 7,
+                "column": 5,
+                "offset": 122
+              },
+              "name": "r",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "r",
+                "kind": "return",
+                "scope_id": 1
+              }
+            },
+            "value": {
+              "type": "Identifier",
+              "pos": {
+                "line": 7,
+                "column": 9,
+                "offset": 126
+              },
+              "name": "x",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "x",
+                "kind": "local",
+                "scope_id": 2
+              }
+            },
+            "original_target": null
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (int)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "int"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    }
+  ],
+  "functions": [
+    {
+      "type": "Function",
+      "pos": {
+        "line": 1,
+        "column": 10,
+        "offset": 9
+      },
+      "name": "f",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 12,
+            "offset": 11
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 28,
+            "offset": 27
+          },
+          "name": "r",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [],
+      "ensures": [],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 1,
+          "column": 35,
+          "offset": 34
+        },
+        "statements": [
+          {
+            "type": "VarDecl",
+            "pos": {
+              "line": 2,
+              "column": 5,
+              "offset": 40
+            },
+            "name": "x",
+            "annotation": "int",
+            "declaration_pos": {
+              "line": 2,
+              "column": 9,
+              "offset": 44
+            },
+            "value": {
+              "type": "Int",
+              "pos": {
+                "line": 2,
+                "column": 18,
+                "offset": 53
+              },
+              "value": 3,
+              "inferred_type": "int"
+            },
+            "inferred_type": "int",
+            "scope_id": 2,
+            "symbol_kind": "local"
+          },
+          {
+            "type": "Block",
+            "pos": {
+              "line": 3,
+              "column": 5,
+              "offset": 60
+            },
+            "statements": [
+              {
+                "type": "VarDecl",
+                "pos": {
+                  "line": 4,
+                  "column": 9,
+                  "offset": 70
+                },
+                "name": "x",
+                "annotation": "bool",
+                "declaration_pos": {
+                  "line": 4,
+                  "column": 13,
+                  "offset": 74
+                },
+                "value": {
+                  "type": "Bool",
+                  "pos": {
+                    "line": 4,
+                    "column": 23,
+                    "offset": 84
+                  },
+                  "value": true,
+                  "inferred_type": "bool"
+                },
+                "inferred_type": "bool",
+                "scope_id": 3,
+                "symbol_kind": "local"
+              },
+              {
+                "type": "If",
+                "pos": {
+                  "line": 5,
+                  "column": 9,
+                  "offset": 98
+                },
+                "condition": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 5,
+                    "column": 13,
+                    "offset": 102
+                  },
+                  "name": "x",
+                  "inferred_type": "bool",
+                  "resolved_symbol": {
+                    "name": "x",
+                    "kind": "local",
+                    "scope_id": 3
+                  }
+                },
+                "then": {
+                  "type": "Assign",
+                  "pos": {
+                    "line": 5,
+                    "column": 16,
+                    "offset": 105
+                  },
+                  "target": {
+                    "type": "Identifier",
+                    "pos": {
+                      "line": 5,
+                      "column": 16,
+                      "offset": 105
+                    },
+                    "name": "r",
+                    "inferred_type": "int",
+                    "resolved_symbol": {
+                      "name": "r",
+                      "kind": "return",
+                      "scope_id": 1
+                    }
+                  },
+                  "value": {
+                    "type": "Identifier",
+                    "pos": {
+                      "line": 5,
+                      "column": 20,
+                      "offset": 109
+                    },
+                    "name": "n",
+                    "inferred_type": "int",
+                    "resolved_symbol": {
+                      "name": "n",
+                      "kind": "parameter",
+                      "scope_id": 1
+                    }
+                  },
+                  "original_target": null
+                },
+                "otherwise": null
+              }
+            ]
+          },
+          {
+            "type": "Assign",
+            "pos": {
+              "line": 7,
+              "column": 5,
+              "offset": 122
+            },
+            "target": {
+              "type": "Identifier",
+              "pos": {
+                "line": 7,
+                "column": 5,
+                "offset": 122
+              },
+              "name": "r",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "r",
+                "kind": "return",
+                "scope_id": 1
+              }
+            },
+            "value": {
+              "type": "Identifier",
+              "pos": {
+                "line": 7,
+                "column": 9,
+                "offset": 126
+              },
+              "name": "x",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "x",
+                "kind": "local",
+                "scope_id": 2
+              }
+            },
+            "original_target": null
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (int)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "int"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    }
+  ],
+  "formulas": []
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "unknown function 'missing'",
+    "pos": {
+      "line": 2,
+      "column": 9,
+      "offset": 29
+    }
+  }
+]

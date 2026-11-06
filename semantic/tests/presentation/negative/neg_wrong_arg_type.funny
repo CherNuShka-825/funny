@@ -1,0 +1,2 @@
+function id(x: int) returns r: int { r = x; }
+function f() returns r: int { r = id(true); }

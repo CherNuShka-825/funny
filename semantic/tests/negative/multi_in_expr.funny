@@ -1,0 +1,2 @@
+pair(n: int) returns a: int, b: int { a = n; b = n; }
+f(n: int) returns r: int { r = pair(n); }

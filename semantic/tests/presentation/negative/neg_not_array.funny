@@ -1,0 +1,1 @@
+function f(n: int) returns r: int { r = n[0]; }

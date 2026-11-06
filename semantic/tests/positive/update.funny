@@ -1,0 +1,5 @@
+set(a: int[], i: int, v: int) returns r: int[] uses tmp: int[] {
+    tmp = a;
+    tmp[i] = v;
+    r = tmp;
+}

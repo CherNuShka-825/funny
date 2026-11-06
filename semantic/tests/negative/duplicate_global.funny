@@ -1,0 +1,2 @@
+foo(n: int) => n > 0;
+foo(n: int) returns r: int { r = n; }

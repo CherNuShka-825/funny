@@ -1,0 +1,4 @@
+function check(a: bool, b: bool) returns r: bool {
+    var tmp = a and not b;
+    r = tmp or false;
+}

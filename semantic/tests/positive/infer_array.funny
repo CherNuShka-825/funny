@@ -1,0 +1,4 @@
+copy(a: int[]) returns r: int[] uses tmp {
+    tmp = a;
+    r = tmp;
+}

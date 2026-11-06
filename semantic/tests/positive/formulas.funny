@@ -1,0 +1,10 @@
+positive(n: int) => n > 0;
+allpositive(a: int[]) => forall(i: int | i < length(a) or i >= 0);
+verify(a: int[], n: int)
+requires positive(n) and n <= length(a)
+returns r: int
+ensures exists(i: int | i >= 0) and r >= 0
+{
+    r = a[0];
+    assert positive(r) or r == 0;
+}

@@ -1,0 +1,1 @@
+function f(a: array<int>, flag: bool) returns r: int { r = a[flag]; }

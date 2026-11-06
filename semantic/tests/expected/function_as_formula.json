@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "'g' is not a formula",
+    "pos": {
+      "line": 2,
+      "column": 20,
+      "offset": 55
+    }
+  }
+]

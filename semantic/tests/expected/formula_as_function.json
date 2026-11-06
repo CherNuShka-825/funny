@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "'ok' is not a function",
+    "pos": {
+      "line": 2,
+      "column": 32,
+      "offset": 52
+    }
+  }
+]

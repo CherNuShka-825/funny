@@ -1,0 +1,5 @@
+f(n: int, a: int[]) returns r: int uses tmp {
+    tmp = n;
+    tmp = a;
+    r = tmp;
+}

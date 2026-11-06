@@ -1,0 +1,10 @@
+function f(n: int) returns r: int {
+    var a = 1;
+    {
+        var b = a + n;
+        {
+            var c = b * 2;
+            r = c;
+        }
+    }
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "function 'pair' returns 2 values; expression requires exactly one",
+    "pos": {
+      "line": 2,
+      "column": 32,
+      "offset": 85
+    }
+  }
+]

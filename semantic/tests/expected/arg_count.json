@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "wrong number of arguments: expected 1, got 2",
+    "pos": {
+      "line": 2,
+      "column": 26,
+      "offset": 61
+    }
+  }
+]

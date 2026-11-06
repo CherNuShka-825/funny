@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "semantic",
+    "message": "array update index: expected int, got int[]",
+    "pos": {
+      "line": 2,
+      "column": 9,
+      "offset": 46
+    }
+  },
+  {
+    "phase": "semantic",
+    "message": "cannot infer type of local 'tmp': no valid assignment",
+    "pos": {
+      "line": 1,
+      "column": 33,
+      "offset": 32
+    }
+  }
+]

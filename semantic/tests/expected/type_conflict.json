@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "assignment to 'tmp': expected int, got int[]",
+    "pos": {
+      "line": 3,
+      "column": 5,
+      "offset": 63
+    }
+  }
+]

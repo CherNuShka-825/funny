@@ -1,0 +1,621 @@
+{
+  "type": "Program",
+  "pos": {
+    "line": 1,
+    "column": 1,
+    "offset": 0
+  },
+  "declarations": [
+    {
+      "type": "Function",
+      "pos": {
+        "line": 1,
+        "column": 10,
+        "offset": 9
+      },
+      "name": "count",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 16,
+            "offset": 15
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 32,
+            "offset": 31
+          },
+          "name": "r",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [],
+      "ensures": [],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 1,
+          "column": 39,
+          "offset": 38
+        },
+        "statements": [
+          {
+            "type": "VarDecl",
+            "pos": {
+              "line": 2,
+              "column": 5,
+              "offset": 44
+            },
+            "name": "i",
+            "annotation": "int",
+            "declaration_pos": {
+              "line": 2,
+              "column": 9,
+              "offset": 48
+            },
+            "value": {
+              "type": "Int",
+              "pos": {
+                "line": 2,
+                "column": 18,
+                "offset": 57
+              },
+              "value": 0,
+              "inferred_type": "int"
+            },
+            "inferred_type": "int",
+            "scope_id": 2,
+            "symbol_kind": "local"
+          },
+          {
+            "type": "Assign",
+            "pos": {
+              "line": 3,
+              "column": 5,
+              "offset": 64
+            },
+            "target": {
+              "type": "Identifier",
+              "pos": {
+                "line": 3,
+                "column": 5,
+                "offset": 64
+              },
+              "name": "r",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "r",
+                "kind": "return",
+                "scope_id": 1
+              }
+            },
+            "value": {
+              "type": "Int",
+              "pos": {
+                "line": 3,
+                "column": 9,
+                "offset": 68
+              },
+              "value": 0,
+              "inferred_type": "int"
+            },
+            "original_target": null
+          },
+          {
+            "type": "While",
+            "pos": {
+              "line": 4,
+              "column": 5,
+              "offset": 75
+            },
+            "condition": {
+              "type": "Binary",
+              "pos": {
+                "line": 4,
+                "column": 12,
+                "offset": 82
+              },
+              "operator": "<",
+              "left": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 4,
+                  "column": 12,
+                  "offset": 82
+                },
+                "name": "i",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "i",
+                  "kind": "local",
+                  "scope_id": 2
+                }
+              },
+              "right": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 4,
+                  "column": 16,
+                  "offset": 86
+                },
+                "name": "n",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "n",
+                  "kind": "parameter",
+                  "scope_id": 1
+                }
+              },
+              "inferred_type": "bool"
+            },
+            "invariants": [],
+            "body": {
+              "type": "Block",
+              "pos": {
+                "line": 4,
+                "column": 19,
+                "offset": 89
+              },
+              "statements": [
+                {
+                  "type": "Assign",
+                  "pos": {
+                    "line": 5,
+                    "column": 9,
+                    "offset": 99
+                  },
+                  "target": {
+                    "type": "Identifier",
+                    "pos": {
+                      "line": 5,
+                      "column": 9,
+                      "offset": 99
+                    },
+                    "name": "i",
+                    "inferred_type": "int",
+                    "resolved_symbol": {
+                      "name": "i",
+                      "kind": "local",
+                      "scope_id": 2
+                    }
+                  },
+                  "value": {
+                    "type": "Binary",
+                    "pos": {
+                      "line": 5,
+                      "column": 13,
+                      "offset": 103
+                    },
+                    "operator": "+",
+                    "left": {
+                      "type": "Identifier",
+                      "pos": {
+                        "line": 5,
+                        "column": 13,
+                        "offset": 103
+                      },
+                      "name": "i",
+                      "inferred_type": "int",
+                      "resolved_symbol": {
+                        "name": "i",
+                        "kind": "local",
+                        "scope_id": 2
+                      }
+                    },
+                    "right": {
+                      "type": "Int",
+                      "pos": {
+                        "line": 5,
+                        "column": 17,
+                        "offset": 107
+                      },
+                      "value": 1,
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  },
+                  "original_target": null
+                },
+                {
+                  "type": "Assign",
+                  "pos": {
+                    "line": 6,
+                    "column": 9,
+                    "offset": 118
+                  },
+                  "target": {
+                    "type": "Identifier",
+                    "pos": {
+                      "line": 6,
+                      "column": 9,
+                      "offset": 118
+                    },
+                    "name": "r",
+                    "inferred_type": "int",
+                    "resolved_symbol": {
+                      "name": "r",
+                      "kind": "return",
+                      "scope_id": 1
+                    }
+                  },
+                  "value": {
+                    "type": "Binary",
+                    "pos": {
+                      "line": 6,
+                      "column": 13,
+                      "offset": 122
+                    },
+                    "operator": "+",
+                    "left": {
+                      "type": "Identifier",
+                      "pos": {
+                        "line": 6,
+                        "column": 13,
+                        "offset": 122
+                      },
+                      "name": "r",
+                      "inferred_type": "int",
+                      "resolved_symbol": {
+                        "name": "r",
+                        "kind": "return",
+                        "scope_id": 1
+                      }
+                    },
+                    "right": {
+                      "type": "Int",
+                      "pos": {
+                        "line": 6,
+                        "column": 17,
+                        "offset": 126
+                      },
+                      "value": 1,
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  },
+                  "original_target": null
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (int)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "int"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    }
+  ],
+  "functions": [
+    {
+      "type": "Function",
+      "pos": {
+        "line": 1,
+        "column": 10,
+        "offset": 9
+      },
+      "name": "count",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 16,
+            "offset": 15
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 32,
+            "offset": 31
+          },
+          "name": "r",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [],
+      "ensures": [],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 1,
+          "column": 39,
+          "offset": 38
+        },
+        "statements": [
+          {
+            "type": "VarDecl",
+            "pos": {
+              "line": 2,
+              "column": 5,
+              "offset": 44
+            },
+            "name": "i",
+            "annotation": "int",
+            "declaration_pos": {
+              "line": 2,
+              "column": 9,
+              "offset": 48
+            },
+            "value": {
+              "type": "Int",
+              "pos": {
+                "line": 2,
+                "column": 18,
+                "offset": 57
+              },
+              "value": 0,
+              "inferred_type": "int"
+            },
+            "inferred_type": "int",
+            "scope_id": 2,
+            "symbol_kind": "local"
+          },
+          {
+            "type": "Assign",
+            "pos": {
+              "line": 3,
+              "column": 5,
+              "offset": 64
+            },
+            "target": {
+              "type": "Identifier",
+              "pos": {
+                "line": 3,
+                "column": 5,
+                "offset": 64
+              },
+              "name": "r",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "r",
+                "kind": "return",
+                "scope_id": 1
+              }
+            },
+            "value": {
+              "type": "Int",
+              "pos": {
+                "line": 3,
+                "column": 9,
+                "offset": 68
+              },
+              "value": 0,
+              "inferred_type": "int"
+            },
+            "original_target": null
+          },
+          {
+            "type": "While",
+            "pos": {
+              "line": 4,
+              "column": 5,
+              "offset": 75
+            },
+            "condition": {
+              "type": "Binary",
+              "pos": {
+                "line": 4,
+                "column": 12,
+                "offset": 82
+              },
+              "operator": "<",
+              "left": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 4,
+                  "column": 12,
+                  "offset": 82
+                },
+                "name": "i",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "i",
+                  "kind": "local",
+                  "scope_id": 2
+                }
+              },
+              "right": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 4,
+                  "column": 16,
+                  "offset": 86
+                },
+                "name": "n",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "n",
+                  "kind": "parameter",
+                  "scope_id": 1
+                }
+              },
+              "inferred_type": "bool"
+            },
+            "invariants": [],
+            "body": {
+              "type": "Block",
+              "pos": {
+                "line": 4,
+                "column": 19,
+                "offset": 89
+              },
+              "statements": [
+                {
+                  "type": "Assign",
+                  "pos": {
+                    "line": 5,
+                    "column": 9,
+                    "offset": 99
+                  },
+                  "target": {
+                    "type": "Identifier",
+                    "pos": {
+                      "line": 5,
+                      "column": 9,
+                      "offset": 99
+                    },
+                    "name": "i",
+                    "inferred_type": "int",
+                    "resolved_symbol": {
+                      "name": "i",
+                      "kind": "local",
+                      "scope_id": 2
+                    }
+                  },
+                  "value": {
+                    "type": "Binary",
+                    "pos": {
+                      "line": 5,
+                      "column": 13,
+                      "offset": 103
+                    },
+                    "operator": "+",
+                    "left": {
+                      "type": "Identifier",
+                      "pos": {
+                        "line": 5,
+                        "column": 13,
+                        "offset": 103
+                      },
+                      "name": "i",
+                      "inferred_type": "int",
+                      "resolved_symbol": {
+                        "name": "i",
+                        "kind": "local",
+                        "scope_id": 2
+                      }
+                    },
+                    "right": {
+                      "type": "Int",
+                      "pos": {
+                        "line": 5,
+                        "column": 17,
+                        "offset": 107
+                      },
+                      "value": 1,
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  },
+                  "original_target": null
+                },
+                {
+                  "type": "Assign",
+                  "pos": {
+                    "line": 6,
+                    "column": 9,
+                    "offset": 118
+                  },
+                  "target": {
+                    "type": "Identifier",
+                    "pos": {
+                      "line": 6,
+                      "column": 9,
+                      "offset": 118
+                    },
+                    "name": "r",
+                    "inferred_type": "int",
+                    "resolved_symbol": {
+                      "name": "r",
+                      "kind": "return",
+                      "scope_id": 1
+                    }
+                  },
+                  "value": {
+                    "type": "Binary",
+                    "pos": {
+                      "line": 6,
+                      "column": 13,
+                      "offset": 122
+                    },
+                    "operator": "+",
+                    "left": {
+                      "type": "Identifier",
+                      "pos": {
+                        "line": 6,
+                        "column": 13,
+                        "offset": 122
+                      },
+                      "name": "r",
+                      "inferred_type": "int",
+                      "resolved_symbol": {
+                        "name": "r",
+                        "kind": "return",
+                        "scope_id": 1
+                      }
+                    },
+                    "right": {
+                      "type": "Int",
+                      "pos": {
+                        "line": 6,
+                        "column": 17,
+                        "offset": 126
+                      },
+                      "value": 1,
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  },
+                  "original_target": null
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (int)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "int"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    }
+  ],
+  "formulas": []
+}

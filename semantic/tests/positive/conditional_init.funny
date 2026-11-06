@@ -1,0 +1,4 @@
+f(n: int) returns r: int uses tmp {
+    if (n > 0) tmp = 1;
+    r = tmp;
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "semantic",
+    "message": "undeclared name 'y' (not declared in this scope)",
+    "pos": {
+      "line": 2,
+      "column": 9,
+      "offset": 35
+    }
+  },
+  {
+    "phase": "semantic",
+    "message": "undeclared name 'z' (not declared in this scope)",
+    "pos": {
+      "line": 2,
+      "column": 13,
+      "offset": 39
+    }
+  }
+]

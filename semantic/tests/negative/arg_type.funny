@@ -1,0 +1,2 @@
+g(a: int[]) returns r: int { r = length(a); }
+f(x: int) returns r: int { r = g(x); }

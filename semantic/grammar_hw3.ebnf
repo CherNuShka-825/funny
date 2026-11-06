@@ -1,0 +1,11 @@
+functionDecl = ["function"] identifier "(" params ")"
+               ["requires" predicate] "returns" variableDef {"," variableDef}
+               ["ensures" predicate] ["uses" localDefs] statement;
+params = [variableDef {"," variableDef}];
+variableDef = identifier ":" type;
+localDefs = localDef {"," localDef};
+localDef = identifier [":" type];
+type = "int" | "bool" | "array" "<" type ">" | type "[" "]";
+statement = assignment | conditional | loop | block | varDecl | assertStmt | assumeStmt;
+varDecl = "var" identifier [":" type] "=" expr ";";
+block = "{" {statement} "}";

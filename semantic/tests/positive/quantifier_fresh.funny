@@ -1,0 +1,5 @@
+nonnegative(n: int) => forall(i: int | i >= 0);
+f(n: int) returns r: int {
+    r = n;
+    assert nonnegative(n);
+}

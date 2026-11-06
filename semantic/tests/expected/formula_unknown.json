@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "undeclared formula 'absent'",
+    "pos": {
+      "line": 1,
+      "column": 20,
+      "offset": 19
+    }
+  }
+]

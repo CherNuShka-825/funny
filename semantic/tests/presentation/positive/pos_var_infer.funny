@@ -1,0 +1,4 @@
+function f() returns r: int {
+    var x = 1;
+    r = x;
+}

@@ -1,0 +1,10 @@
+// Extended Funny: boolean variables and bool arrays.
+check(flags: bool[], other: bool[]) returns equal: bool, size: int {
+    equal = flags == other;
+    size = length(flags);
+}
+
+flip(a: bool[], i: int) returns r: bool[] {
+    r = a;
+    r[i] = not r[i];
+}

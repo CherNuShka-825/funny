@@ -1,0 +1,2 @@
+g(x: int) returns r: int { r = x; }
+f() returns r: int { r = g(1, 2); }

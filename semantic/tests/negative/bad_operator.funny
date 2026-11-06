@@ -1,0 +1,1 @@
+f(n: int, a: int[]) returns r: int { r = a + n; }

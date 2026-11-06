@@ -1,0 +1,3 @@
+f(n: int) returns r: int ensures forall(n: int | n >= 0) {
+    r = n;
+}

@@ -1,0 +1,4 @@
+f(a: int[]) returns r: int uses tmp {
+    tmp[a] = 42;
+    r = 0;
+}

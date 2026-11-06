@@ -1,0 +1,6 @@
+first(n: int) returns r: int {
+    r = second(n);
+}
+second(n: int) returns r: int {
+    r = n + 1;
+}

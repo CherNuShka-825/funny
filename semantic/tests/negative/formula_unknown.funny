@@ -1,0 +1,1 @@
+f(n: int) requires absent(n) returns r: int { r = n; }

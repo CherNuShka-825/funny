@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "operator '==' requires matching operand types, got int[] and bool[]",
+    "pos": {
+      "line": 2,
+      "column": 9,
+      "offset": 61
+    }
+  }
+]

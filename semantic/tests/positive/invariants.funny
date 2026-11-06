@@ -1,0 +1,9 @@
+count(n: int) returns r: int uses i {
+    i = 0;
+    r = 0;
+    while (i < n) invariant i >= 0 {
+        r = r + i;
+        i = i + 1;
+    }
+    assume r >= 0;
+}

@@ -1,0 +1,5 @@
+positive(n: int) => n > 0;
+function count(n: int) requires positive(n) returns r: int
+    ensures r >= 0 and forall(i: int | i >= 0) {
+    r = n;
+}

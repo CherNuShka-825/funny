@@ -1,0 +1,5 @@
+one(n: int) returns a: int { a = n; }
+f(n: int) returns r: int uses x: int, y: int {
+    x, y = one(n);
+    r = 0;
+}

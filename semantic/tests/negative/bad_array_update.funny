@@ -1,0 +1,4 @@
+f(a: int[], i: int) returns r: int[] {
+    a[i] = a;
+    r = a;
+}

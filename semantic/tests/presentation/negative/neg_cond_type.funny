@@ -1,0 +1,1 @@
+function f(x: int) returns r: int { if (x) r = 1; }

@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "semantic",
+    "message": "array update value: expected int, got int[]",
+    "pos": {
+      "line": 2,
+      "column": 12,
+      "offset": 50
+    }
+  },
+  {
+    "phase": "semantic",
+    "message": "cannot assign to 'a' (read-only parameter)",
+    "pos": {
+      "line": 2,
+      "column": 5,
+      "offset": 43
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "phase": "semantic",
+    "message": "wrong number of assignment targets: expected 2, got 3",
+    "pos": {
+      "line": 3,
+      "column": 5,
+      "offset": 103
+    }
+  },
+  {
+    "phase": "semantic",
+    "message": "cannot infer type of local 'x': no valid assignment",
+    "pos": {
+      "line": 2,
+      "column": 31,
+      "offset": 84
+    }
+  },
+  {
+    "phase": "semantic",
+    "message": "cannot infer type of local 'y': no valid assignment",
+    "pos": {
+      "line": 2,
+      "column": 34,
+      "offset": 87
+    }
+  }
+]

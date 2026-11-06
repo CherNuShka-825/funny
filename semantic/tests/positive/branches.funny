@@ -1,0 +1,8 @@
+choose(n: int) returns r: int uses tmp {
+    if (n > 0) {
+        tmp = n;
+    } else {
+        tmp = 0;
+    }
+    r = tmp;
+}

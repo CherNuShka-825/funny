@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "operator '+' requires int operands, got int[] and int",
+    "pos": {
+      "line": 1,
+      "column": 42,
+      "offset": 41
+    }
+  }
+]

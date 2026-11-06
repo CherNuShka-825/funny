@@ -1,0 +1,2 @@
+ok(x: int) => x > 0;
+f(x: int) returns r: int { r = ok(x); }

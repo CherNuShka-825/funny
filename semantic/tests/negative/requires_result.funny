@@ -1,0 +1,3 @@
+f(n: int) requires r > 0 returns r: int {
+    r = n;
+}

@@ -1,0 +1,3 @@
+notCompatible(a: int[], b: bool[]) returns r: bool {
+    r = a == b;
+}

@@ -1,0 +1,4 @@
+f(i: int) returns r: int uses a {
+    a[i] = 42;
+    r = a[i];
+}

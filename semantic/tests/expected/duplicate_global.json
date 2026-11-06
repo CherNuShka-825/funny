@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "duplicate declaration of 'foo' (previous declaration at 1:1)",
+    "pos": {
+      "line": 2,
+      "column": 1,
+      "offset": 22
+    }
+  }
+]

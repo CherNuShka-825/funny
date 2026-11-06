@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "length() argument: expected an array, got int",
+    "pos": {
+      "line": 1,
+      "column": 26,
+      "offset": 25
+    }
+  }
+]

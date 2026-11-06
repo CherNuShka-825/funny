@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "semantic",
+    "message": "cannot assign to 'a' (read-only parameter)",
+    "pos": {
+      "line": 2,
+      "column": 5,
+      "offset": 43
+    }
+  }
+]

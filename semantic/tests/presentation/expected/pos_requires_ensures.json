@@ -1,0 +1,670 @@
+{
+  "type": "Program",
+  "pos": {
+    "line": 1,
+    "column": 1,
+    "offset": 0
+  },
+  "declarations": [
+    {
+      "type": "Formula",
+      "pos": {
+        "line": 1,
+        "column": 1,
+        "offset": 0
+      },
+      "name": "positive",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 10,
+            "offset": 9
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "predicate": {
+        "type": "Binary",
+        "pos": {
+          "line": 1,
+          "column": 21,
+          "offset": 20
+        },
+        "operator": ">",
+        "left": {
+          "type": "Identifier",
+          "pos": {
+            "line": 1,
+            "column": 21,
+            "offset": 20
+          },
+          "name": "n",
+          "inferred_type": "int",
+          "resolved_symbol": {
+            "name": "n",
+            "kind": "parameter",
+            "scope_id": 1
+          }
+        },
+        "right": {
+          "type": "Int",
+          "pos": {
+            "line": 1,
+            "column": 25,
+            "offset": 24
+          },
+          "value": 0,
+          "inferred_type": "int"
+        },
+        "inferred_type": "bool"
+      },
+      "inferred_type": "func(int) -> (bool)",
+      "signature": {
+        "kind": "formula",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "bool"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "formula"
+    },
+    {
+      "type": "Function",
+      "pos": {
+        "line": 2,
+        "column": 10,
+        "offset": 36
+      },
+      "name": "count",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 2,
+            "column": 16,
+            "offset": 42
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 2,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 2,
+            "column": 53,
+            "offset": 79
+          },
+          "name": "r",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 2,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [
+        {
+          "type": "Contract",
+          "pos": {
+            "line": 2,
+            "column": 24,
+            "offset": 50
+          },
+          "expression": {
+            "type": "FormulaRef",
+            "pos": {
+              "line": 2,
+              "column": 33,
+              "offset": 59
+            },
+            "name": "positive",
+            "args": [
+              {
+                "type": "Identifier",
+                "pos": {
+                  "line": 2,
+                  "column": 42,
+                  "offset": 68
+                },
+                "name": "n",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "n",
+                  "kind": "parameter",
+                  "scope_id": 2
+                }
+              }
+            ],
+            "resolved_symbol": {
+              "name": "positive",
+              "kind": "formula",
+              "scope_id": 0
+            },
+            "inferred_type": "bool"
+          }
+        }
+      ],
+      "ensures": [
+        {
+          "type": "Contract",
+          "pos": {
+            "line": 3,
+            "column": 5,
+            "offset": 90
+          },
+          "expression": {
+            "type": "Binary",
+            "pos": {
+              "line": 3,
+              "column": 13,
+              "offset": 98
+            },
+            "operator": "and",
+            "left": {
+              "type": "Binary",
+              "pos": {
+                "line": 3,
+                "column": 13,
+                "offset": 98
+              },
+              "operator": ">=",
+              "left": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 3,
+                  "column": 13,
+                  "offset": 98
+                },
+                "name": "r",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 2
+                }
+              },
+              "right": {
+                "type": "Int",
+                "pos": {
+                  "line": 3,
+                  "column": 18,
+                  "offset": 103
+                },
+                "value": 0,
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "right": {
+              "type": "Quantifier",
+              "pos": {
+                "line": 3,
+                "column": 24,
+                "offset": 109
+              },
+              "quantifier": "forall",
+              "variable": {
+                "type": "Parameter",
+                "pos": {
+                  "line": 3,
+                  "column": 31,
+                  "offset": 116
+                },
+                "name": "i",
+                "annotation": "int",
+                "inferred_type": "int",
+                "scope_id": 3,
+                "symbol_kind": "quantifier"
+              },
+              "predicate": {
+                "type": "Binary",
+                "pos": {
+                  "line": 3,
+                  "column": 40,
+                  "offset": 125
+                },
+                "operator": ">=",
+                "left": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 3,
+                    "column": 40,
+                    "offset": 125
+                  },
+                  "name": "i",
+                  "inferred_type": "int",
+                  "resolved_symbol": {
+                    "name": "i",
+                    "kind": "quantifier",
+                    "scope_id": 3
+                  }
+                },
+                "right": {
+                  "type": "Int",
+                  "pos": {
+                    "line": 3,
+                    "column": 45,
+                    "offset": 130
+                  },
+                  "value": 0,
+                  "inferred_type": "int"
+                },
+                "inferred_type": "bool"
+              },
+              "inferred_type": "bool"
+            },
+            "inferred_type": "bool"
+          }
+        }
+      ],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 3,
+          "column": 48,
+          "offset": 133
+        },
+        "statements": [
+          {
+            "type": "Assign",
+            "pos": {
+              "line": 4,
+              "column": 5,
+              "offset": 139
+            },
+            "target": {
+              "type": "Identifier",
+              "pos": {
+                "line": 4,
+                "column": 5,
+                "offset": 139
+              },
+              "name": "r",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "r",
+                "kind": "return",
+                "scope_id": 2
+              }
+            },
+            "value": {
+              "type": "Identifier",
+              "pos": {
+                "line": 4,
+                "column": 9,
+                "offset": 143
+              },
+              "name": "n",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "n",
+                "kind": "parameter",
+                "scope_id": 2
+              }
+            },
+            "original_target": null
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (int)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "int"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    }
+  ],
+  "functions": [
+    {
+      "type": "Function",
+      "pos": {
+        "line": 2,
+        "column": 10,
+        "offset": 36
+      },
+      "name": "count",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 2,
+            "column": 16,
+            "offset": 42
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 2,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 2,
+            "column": 53,
+            "offset": 79
+          },
+          "name": "r",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 2,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [
+        {
+          "type": "Contract",
+          "pos": {
+            "line": 2,
+            "column": 24,
+            "offset": 50
+          },
+          "expression": {
+            "type": "FormulaRef",
+            "pos": {
+              "line": 2,
+              "column": 33,
+              "offset": 59
+            },
+            "name": "positive",
+            "args": [
+              {
+                "type": "Identifier",
+                "pos": {
+                  "line": 2,
+                  "column": 42,
+                  "offset": 68
+                },
+                "name": "n",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "n",
+                  "kind": "parameter",
+                  "scope_id": 2
+                }
+              }
+            ],
+            "resolved_symbol": {
+              "name": "positive",
+              "kind": "formula",
+              "scope_id": 0
+            },
+            "inferred_type": "bool"
+          }
+        }
+      ],
+      "ensures": [
+        {
+          "type": "Contract",
+          "pos": {
+            "line": 3,
+            "column": 5,
+            "offset": 90
+          },
+          "expression": {
+            "type": "Binary",
+            "pos": {
+              "line": 3,
+              "column": 13,
+              "offset": 98
+            },
+            "operator": "and",
+            "left": {
+              "type": "Binary",
+              "pos": {
+                "line": 3,
+                "column": 13,
+                "offset": 98
+              },
+              "operator": ">=",
+              "left": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 3,
+                  "column": 13,
+                  "offset": 98
+                },
+                "name": "r",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 2
+                }
+              },
+              "right": {
+                "type": "Int",
+                "pos": {
+                  "line": 3,
+                  "column": 18,
+                  "offset": 103
+                },
+                "value": 0,
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "right": {
+              "type": "Quantifier",
+              "pos": {
+                "line": 3,
+                "column": 24,
+                "offset": 109
+              },
+              "quantifier": "forall",
+              "variable": {
+                "type": "Parameter",
+                "pos": {
+                  "line": 3,
+                  "column": 31,
+                  "offset": 116
+                },
+                "name": "i",
+                "annotation": "int",
+                "inferred_type": "int",
+                "scope_id": 3,
+                "symbol_kind": "quantifier"
+              },
+              "predicate": {
+                "type": "Binary",
+                "pos": {
+                  "line": 3,
+                  "column": 40,
+                  "offset": 125
+                },
+                "operator": ">=",
+                "left": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 3,
+                    "column": 40,
+                    "offset": 125
+                  },
+                  "name": "i",
+                  "inferred_type": "int",
+                  "resolved_symbol": {
+                    "name": "i",
+                    "kind": "quantifier",
+                    "scope_id": 3
+                  }
+                },
+                "right": {
+                  "type": "Int",
+                  "pos": {
+                    "line": 3,
+                    "column": 45,
+                    "offset": 130
+                  },
+                  "value": 0,
+                  "inferred_type": "int"
+                },
+                "inferred_type": "bool"
+              },
+              "inferred_type": "bool"
+            },
+            "inferred_type": "bool"
+          }
+        }
+      ],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 3,
+          "column": 48,
+          "offset": 133
+        },
+        "statements": [
+          {
+            "type": "Assign",
+            "pos": {
+              "line": 4,
+              "column": 5,
+              "offset": 139
+            },
+            "target": {
+              "type": "Identifier",
+              "pos": {
+                "line": 4,
+                "column": 5,
+                "offset": 139
+              },
+              "name": "r",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "r",
+                "kind": "return",
+                "scope_id": 2
+              }
+            },
+            "value": {
+              "type": "Identifier",
+              "pos": {
+                "line": 4,
+                "column": 9,
+                "offset": 143
+              },
+              "name": "n",
+              "inferred_type": "int",
+              "resolved_symbol": {
+                "name": "n",
+                "kind": "parameter",
+                "scope_id": 2
+              }
+            },
+            "original_target": null
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (int)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "int"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    }
+  ],
+  "formulas": [
+    {
+      "type": "Formula",
+      "pos": {
+        "line": 1,
+        "column": 1,
+        "offset": 0
+      },
+      "name": "positive",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 10,
+            "offset": 9
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "predicate": {
+        "type": "Binary",
+        "pos": {
+          "line": 1,
+          "column": 21,
+          "offset": 20
+        },
+        "operator": ">",
+        "left": {
+          "type": "Identifier",
+          "pos": {
+            "line": 1,
+            "column": 21,
+            "offset": 20
+          },
+          "name": "n",
+          "inferred_type": "int",
+          "resolved_symbol": {
+            "name": "n",
+            "kind": "parameter",
+            "scope_id": 1
+          }
+        },
+        "right": {
+          "type": "Int",
+          "pos": {
+            "line": 1,
+            "column": 25,
+            "offset": 24
+          },
+          "value": 0,
+          "inferred_type": "int"
+        },
+        "inferred_type": "bool"
+      },
+      "inferred_type": "func(int) -> (bool)",
+      "signature": {
+        "kind": "formula",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "bool"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "formula"
+    }
+  ]
+}

@@ -1,0 +1,921 @@
+{
+  "type": "Program",
+  "pos": {
+    "line": 1,
+    "column": 1,
+    "offset": 0
+  },
+  "declarations": [
+    {
+      "type": "Function",
+      "pos": {
+        "line": 1,
+        "column": 10,
+        "offset": 9
+      },
+      "name": "even",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 15,
+            "offset": 14
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 31,
+            "offset": 30
+          },
+          "name": "r",
+          "annotation": "bool",
+          "inferred_type": "bool",
+          "scope_id": 1,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [],
+      "ensures": [],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 1,
+          "column": 39,
+          "offset": 38
+        },
+        "statements": [
+          {
+            "type": "If",
+            "pos": {
+              "line": 2,
+              "column": 5,
+              "offset": 44
+            },
+            "condition": {
+              "type": "Binary",
+              "pos": {
+                "line": 2,
+                "column": 9,
+                "offset": 48
+              },
+              "operator": "==",
+              "left": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 2,
+                  "column": 9,
+                  "offset": 48
+                },
+                "name": "n",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "n",
+                  "kind": "parameter",
+                  "scope_id": 1
+                }
+              },
+              "right": {
+                "type": "Int",
+                "pos": {
+                  "line": 2,
+                  "column": 14,
+                  "offset": 53
+                },
+                "value": 0,
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "then": {
+              "type": "Assign",
+              "pos": {
+                "line": 2,
+                "column": 17,
+                "offset": 56
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 2,
+                  "column": 17,
+                  "offset": 56
+                },
+                "name": "r",
+                "inferred_type": "bool",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 1
+                }
+              },
+              "value": {
+                "type": "Bool",
+                "pos": {
+                  "line": 2,
+                  "column": 21,
+                  "offset": 60
+                },
+                "value": true,
+                "inferred_type": "bool"
+              },
+              "original_target": null
+            },
+            "otherwise": {
+              "type": "Assign",
+              "pos": {
+                "line": 3,
+                "column": 10,
+                "offset": 75
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 3,
+                  "column": 10,
+                  "offset": 75
+                },
+                "name": "r",
+                "inferred_type": "bool",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 1
+                }
+              },
+              "value": {
+                "type": "Call",
+                "pos": {
+                  "line": 3,
+                  "column": 14,
+                  "offset": 79
+                },
+                "callee": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 3,
+                    "column": 14,
+                    "offset": 79
+                  },
+                  "name": "odd",
+                  "inferred_type": "func(int) -> (bool)",
+                  "resolved_symbol": {
+                    "name": "odd",
+                    "kind": "function",
+                    "scope_id": 0
+                  }
+                },
+                "args": [
+                  {
+                    "type": "Binary",
+                    "pos": {
+                      "line": 3,
+                      "column": 18,
+                      "offset": 83
+                    },
+                    "operator": "-",
+                    "left": {
+                      "type": "Identifier",
+                      "pos": {
+                        "line": 3,
+                        "column": 18,
+                        "offset": 83
+                      },
+                      "name": "n",
+                      "inferred_type": "int",
+                      "resolved_symbol": {
+                        "name": "n",
+                        "kind": "parameter",
+                        "scope_id": 1
+                      }
+                    },
+                    "right": {
+                      "type": "Int",
+                      "pos": {
+                        "line": 3,
+                        "column": 22,
+                        "offset": 87
+                      },
+                      "value": 1,
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  }
+                ],
+                "inferred_type": "bool"
+              },
+              "original_target": null
+            }
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (bool)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "bool"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    },
+    {
+      "type": "Function",
+      "pos": {
+        "line": 5,
+        "column": 10,
+        "offset": 102
+      },
+      "name": "odd",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 5,
+            "column": 14,
+            "offset": 106
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 3,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 5,
+            "column": 30,
+            "offset": 122
+          },
+          "name": "r",
+          "annotation": "bool",
+          "inferred_type": "bool",
+          "scope_id": 3,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [],
+      "ensures": [],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 5,
+          "column": 38,
+          "offset": 130
+        },
+        "statements": [
+          {
+            "type": "If",
+            "pos": {
+              "line": 6,
+              "column": 5,
+              "offset": 136
+            },
+            "condition": {
+              "type": "Binary",
+              "pos": {
+                "line": 6,
+                "column": 9,
+                "offset": 140
+              },
+              "operator": "==",
+              "left": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 6,
+                  "column": 9,
+                  "offset": 140
+                },
+                "name": "n",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "n",
+                  "kind": "parameter",
+                  "scope_id": 3
+                }
+              },
+              "right": {
+                "type": "Int",
+                "pos": {
+                  "line": 6,
+                  "column": 14,
+                  "offset": 145
+                },
+                "value": 0,
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "then": {
+              "type": "Assign",
+              "pos": {
+                "line": 6,
+                "column": 17,
+                "offset": 148
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 6,
+                  "column": 17,
+                  "offset": 148
+                },
+                "name": "r",
+                "inferred_type": "bool",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 3
+                }
+              },
+              "value": {
+                "type": "Bool",
+                "pos": {
+                  "line": 6,
+                  "column": 21,
+                  "offset": 152
+                },
+                "value": false,
+                "inferred_type": "bool"
+              },
+              "original_target": null
+            },
+            "otherwise": {
+              "type": "Assign",
+              "pos": {
+                "line": 7,
+                "column": 10,
+                "offset": 168
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 7,
+                  "column": 10,
+                  "offset": 168
+                },
+                "name": "r",
+                "inferred_type": "bool",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 3
+                }
+              },
+              "value": {
+                "type": "Call",
+                "pos": {
+                  "line": 7,
+                  "column": 14,
+                  "offset": 172
+                },
+                "callee": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 7,
+                    "column": 14,
+                    "offset": 172
+                  },
+                  "name": "even",
+                  "inferred_type": "func(int) -> (bool)",
+                  "resolved_symbol": {
+                    "name": "even",
+                    "kind": "function",
+                    "scope_id": 0
+                  }
+                },
+                "args": [
+                  {
+                    "type": "Binary",
+                    "pos": {
+                      "line": 7,
+                      "column": 19,
+                      "offset": 177
+                    },
+                    "operator": "-",
+                    "left": {
+                      "type": "Identifier",
+                      "pos": {
+                        "line": 7,
+                        "column": 19,
+                        "offset": 177
+                      },
+                      "name": "n",
+                      "inferred_type": "int",
+                      "resolved_symbol": {
+                        "name": "n",
+                        "kind": "parameter",
+                        "scope_id": 3
+                      }
+                    },
+                    "right": {
+                      "type": "Int",
+                      "pos": {
+                        "line": 7,
+                        "column": 23,
+                        "offset": 181
+                      },
+                      "value": 1,
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  }
+                ],
+                "inferred_type": "bool"
+              },
+              "original_target": null
+            }
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (bool)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "bool"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    }
+  ],
+  "functions": [
+    {
+      "type": "Function",
+      "pos": {
+        "line": 1,
+        "column": 10,
+        "offset": 9
+      },
+      "name": "even",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 15,
+            "offset": 14
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 1,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 1,
+            "column": 31,
+            "offset": 30
+          },
+          "name": "r",
+          "annotation": "bool",
+          "inferred_type": "bool",
+          "scope_id": 1,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [],
+      "ensures": [],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 1,
+          "column": 39,
+          "offset": 38
+        },
+        "statements": [
+          {
+            "type": "If",
+            "pos": {
+              "line": 2,
+              "column": 5,
+              "offset": 44
+            },
+            "condition": {
+              "type": "Binary",
+              "pos": {
+                "line": 2,
+                "column": 9,
+                "offset": 48
+              },
+              "operator": "==",
+              "left": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 2,
+                  "column": 9,
+                  "offset": 48
+                },
+                "name": "n",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "n",
+                  "kind": "parameter",
+                  "scope_id": 1
+                }
+              },
+              "right": {
+                "type": "Int",
+                "pos": {
+                  "line": 2,
+                  "column": 14,
+                  "offset": 53
+                },
+                "value": 0,
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "then": {
+              "type": "Assign",
+              "pos": {
+                "line": 2,
+                "column": 17,
+                "offset": 56
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 2,
+                  "column": 17,
+                  "offset": 56
+                },
+                "name": "r",
+                "inferred_type": "bool",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 1
+                }
+              },
+              "value": {
+                "type": "Bool",
+                "pos": {
+                  "line": 2,
+                  "column": 21,
+                  "offset": 60
+                },
+                "value": true,
+                "inferred_type": "bool"
+              },
+              "original_target": null
+            },
+            "otherwise": {
+              "type": "Assign",
+              "pos": {
+                "line": 3,
+                "column": 10,
+                "offset": 75
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 3,
+                  "column": 10,
+                  "offset": 75
+                },
+                "name": "r",
+                "inferred_type": "bool",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 1
+                }
+              },
+              "value": {
+                "type": "Call",
+                "pos": {
+                  "line": 3,
+                  "column": 14,
+                  "offset": 79
+                },
+                "callee": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 3,
+                    "column": 14,
+                    "offset": 79
+                  },
+                  "name": "odd",
+                  "inferred_type": "func(int) -> (bool)",
+                  "resolved_symbol": {
+                    "name": "odd",
+                    "kind": "function",
+                    "scope_id": 0
+                  }
+                },
+                "args": [
+                  {
+                    "type": "Binary",
+                    "pos": {
+                      "line": 3,
+                      "column": 18,
+                      "offset": 83
+                    },
+                    "operator": "-",
+                    "left": {
+                      "type": "Identifier",
+                      "pos": {
+                        "line": 3,
+                        "column": 18,
+                        "offset": 83
+                      },
+                      "name": "n",
+                      "inferred_type": "int",
+                      "resolved_symbol": {
+                        "name": "n",
+                        "kind": "parameter",
+                        "scope_id": 1
+                      }
+                    },
+                    "right": {
+                      "type": "Int",
+                      "pos": {
+                        "line": 3,
+                        "column": 22,
+                        "offset": 87
+                      },
+                      "value": 1,
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  }
+                ],
+                "inferred_type": "bool"
+              },
+              "original_target": null
+            }
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (bool)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "bool"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    },
+    {
+      "type": "Function",
+      "pos": {
+        "line": 5,
+        "column": 10,
+        "offset": 102
+      },
+      "name": "odd",
+      "params": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 5,
+            "column": 14,
+            "offset": 106
+          },
+          "name": "n",
+          "annotation": "int",
+          "inferred_type": "int",
+          "scope_id": 3,
+          "symbol_kind": "parameter"
+        }
+      ],
+      "returns": [
+        {
+          "type": "Parameter",
+          "pos": {
+            "line": 5,
+            "column": 30,
+            "offset": 122
+          },
+          "name": "r",
+          "annotation": "bool",
+          "inferred_type": "bool",
+          "scope_id": 3,
+          "symbol_kind": "return"
+        }
+      ],
+      "requires": [],
+      "ensures": [],
+      "locals": [],
+      "body": {
+        "type": "Block",
+        "pos": {
+          "line": 5,
+          "column": 38,
+          "offset": 130
+        },
+        "statements": [
+          {
+            "type": "If",
+            "pos": {
+              "line": 6,
+              "column": 5,
+              "offset": 136
+            },
+            "condition": {
+              "type": "Binary",
+              "pos": {
+                "line": 6,
+                "column": 9,
+                "offset": 140
+              },
+              "operator": "==",
+              "left": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 6,
+                  "column": 9,
+                  "offset": 140
+                },
+                "name": "n",
+                "inferred_type": "int",
+                "resolved_symbol": {
+                  "name": "n",
+                  "kind": "parameter",
+                  "scope_id": 3
+                }
+              },
+              "right": {
+                "type": "Int",
+                "pos": {
+                  "line": 6,
+                  "column": 14,
+                  "offset": 145
+                },
+                "value": 0,
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "then": {
+              "type": "Assign",
+              "pos": {
+                "line": 6,
+                "column": 17,
+                "offset": 148
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 6,
+                  "column": 17,
+                  "offset": 148
+                },
+                "name": "r",
+                "inferred_type": "bool",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 3
+                }
+              },
+              "value": {
+                "type": "Bool",
+                "pos": {
+                  "line": 6,
+                  "column": 21,
+                  "offset": 152
+                },
+                "value": false,
+                "inferred_type": "bool"
+              },
+              "original_target": null
+            },
+            "otherwise": {
+              "type": "Assign",
+              "pos": {
+                "line": 7,
+                "column": 10,
+                "offset": 168
+              },
+              "target": {
+                "type": "Identifier",
+                "pos": {
+                  "line": 7,
+                  "column": 10,
+                  "offset": 168
+                },
+                "name": "r",
+                "inferred_type": "bool",
+                "resolved_symbol": {
+                  "name": "r",
+                  "kind": "return",
+                  "scope_id": 3
+                }
+              },
+              "value": {
+                "type": "Call",
+                "pos": {
+                  "line": 7,
+                  "column": 14,
+                  "offset": 172
+                },
+                "callee": {
+                  "type": "Identifier",
+                  "pos": {
+                    "line": 7,
+                    "column": 14,
+                    "offset": 172
+                  },
+                  "name": "even",
+                  "inferred_type": "func(int) -> (bool)",
+                  "resolved_symbol": {
+                    "name": "even",
+                    "kind": "function",
+                    "scope_id": 0
+                  }
+                },
+                "args": [
+                  {
+                    "type": "Binary",
+                    "pos": {
+                      "line": 7,
+                      "column": 19,
+                      "offset": 177
+                    },
+                    "operator": "-",
+                    "left": {
+                      "type": "Identifier",
+                      "pos": {
+                        "line": 7,
+                        "column": 19,
+                        "offset": 177
+                      },
+                      "name": "n",
+                      "inferred_type": "int",
+                      "resolved_symbol": {
+                        "name": "n",
+                        "kind": "parameter",
+                        "scope_id": 3
+                      }
+                    },
+                    "right": {
+                      "type": "Int",
+                      "pos": {
+                        "line": 7,
+                        "column": 23,
+                        "offset": 181
+                      },
+                      "value": 1,
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  }
+                ],
+                "inferred_type": "bool"
+              },
+              "original_target": null
+            }
+          }
+        ]
+      },
+      "syntax": "slides",
+      "inferred_type": "func(int) -> (bool)",
+      "signature": {
+        "kind": "function",
+        "params": [
+          "int"
+        ],
+        "returns": [
+          "bool"
+        ]
+      },
+      "scope_id": 0,
+      "symbol_kind": "function"
+    }
+  ],
+  "formulas": []
+}

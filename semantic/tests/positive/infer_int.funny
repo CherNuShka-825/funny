@@ -1,0 +1,4 @@
+calc(n: int) returns r: int uses tmp {
+    tmp = n + 3;
+    r = tmp * 2;
+}

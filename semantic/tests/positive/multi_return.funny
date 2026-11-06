@@ -1,0 +1,8 @@
+pair(n: int) returns left: int, right: int {
+    left = n;
+    right = n + 1;
+}
+sumPair(n: int) returns r: int uses x, y {
+    x, y = pair(n);
+    r = x + y;
+}
