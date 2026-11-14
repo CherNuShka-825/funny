@@ -1,0 +1,4 @@
+digraph "CFG_f" {
+  node [shape=box];
+  B1 [label="B1\n$t3 = x + 6\n$t4 = $t3 + 6\nr = $t4\nreturn r"];
+}

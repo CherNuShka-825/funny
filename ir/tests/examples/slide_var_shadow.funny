@@ -1,0 +1,8 @@
+function f(x: int) returns r: int {
+    var a = x;
+    {
+        var a = x + 1;
+        r = a;
+    }
+    r = r + a;
+}

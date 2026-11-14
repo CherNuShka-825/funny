@@ -1,0 +1,11 @@
+pair(n: int) returns a: int, b: int {
+  a = n;
+  b = n + 1;
+}
+total(n: int) returns r: int uses x, y {
+  x, y = pair(n);
+  r = x + y;
+}
+triple(n: int) returns r: int {
+  r = total(n) + n;
+}

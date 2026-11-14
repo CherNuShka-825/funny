@@ -1,0 +1,8 @@
+check(x: int) returns r: int {
+  if (not (x == 0) and (x > 0 or x < 0)) r = 1;
+  else r = 0;
+}
+impl(x: int) returns r: int {
+  if ((x > 0) -> (x >= 0)) r = 1;
+  else r = 0;
+}

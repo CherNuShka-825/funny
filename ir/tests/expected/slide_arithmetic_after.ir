@@ -1,0 +1,5 @@
+function f(x: int):
+  $t3 = x + 6
+  $t4 = $t3 + 6
+  r = $t4
+  return r

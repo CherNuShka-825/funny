@@ -1,0 +1,7 @@
+f(a: int, b: int) returns r: int uses x: int, y: int, z: int {
+  z = a;
+  x = z + b;
+  z = x + 1;
+  y = z + b;
+  r = y;
+}

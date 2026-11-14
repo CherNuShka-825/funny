@@ -1,0 +1,6 @@
+graph "Interference_f" {
+  "$t3";
+  "$t4";
+  "r";
+  "x";
+}

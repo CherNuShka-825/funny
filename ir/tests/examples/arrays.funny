@@ -1,0 +1,9 @@
+update(a: int[], i: int) returns r: int[], len: int uses tmp: int[] {
+  tmp = a;
+  tmp[i] = tmp[i] + 10;
+  r = tmp;
+  len = length(r);
+}
+read(a: int[]) returns r: int {
+  r = a[0];
+}

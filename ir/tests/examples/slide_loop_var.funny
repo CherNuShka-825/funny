@@ -1,0 +1,7 @@
+function count(x: int) returns r: int {
+    let i = 0;
+    while (i < x) {
+        i = i + 1;
+    }
+    return i;
+}

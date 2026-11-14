@@ -1,0 +1,4 @@
+short(n: int) returns r: int {
+  r = 0;
+  if (n == 0 or 100 / n > 0) r = 1;
+}

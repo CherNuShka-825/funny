@@ -1,0 +1,8 @@
+// Slide 14's intended branch, with valid Funny syntax.
+// Behaviour: x+12 if x>0, otherwise 0 (the slide's "for all x" is incorrect).
+f(x: int) returns r: int uses a: int, b: int {
+  a = 2 * 3;
+  b = a * 1;
+  r = x + a + b;
+  if (x > 0) { r = r; } else { r = 0; }
+}

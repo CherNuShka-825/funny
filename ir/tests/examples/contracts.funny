@@ -1,0 +1,6 @@
+positive(x: int) => x > 0;
+f(n: int) requires positive(n) returns r: int ensures r >= 0 {
+  assume positive(n);
+  r = n + 1;
+  assert r > 0;
+}

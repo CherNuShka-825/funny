@@ -1,0 +1,22 @@
+// Extension of Funny: bool and bool[] as declared types.
+// Compare arrays element by element using == or !=.
+equalFlags(a: bool[], b: bool[]) returns r: bool {
+    r = a == b;
+}
+
+differentFlags(a: bool[], b: bool[]) returns r: bool {
+    r = a != b;
+}
+
+sameIntegers(a: int[], b: int[]) returns r: bool {
+    r = a == b;
+}
+
+invertFirst(flags: bool[]) returns r: bool[] {
+    r = flags;
+    r[0] = not r[0];
+}
+
+choose(flag: bool) returns r: int {
+    if (flag) r = 10; else r = 20;
+}

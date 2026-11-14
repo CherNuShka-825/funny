@@ -1,0 +1,6 @@
+// Slide 18: arithmetic slice; actual Funny has named output and uses locals.
+f(x: int) returns r: int uses a: int, b: int {
+  a = 2 * 3;
+  b = a * 1;
+  r = x + a + b;
+}

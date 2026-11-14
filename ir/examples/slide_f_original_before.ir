@@ -1,0 +1,15 @@
+function f(x: int):
+  $t1 = 2 * 3
+  a = $t1
+  $t2 = a * 1
+  b = $t2
+  $t3 = x + a
+  $t4 = $t3 + b
+  r = $t4
+  $t5 = x > 0
+  if $t5 goto L1 else L2
+  L1:
+  return r
+  L2:
+  return 0
+

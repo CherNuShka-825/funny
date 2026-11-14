@@ -1,0 +1,5 @@
+f(x: int) returns r: int uses a: int {
+  a = 4;
+  if (x > 0) { a = 6; } else { a = 7; }
+  r = a + 1;
+}

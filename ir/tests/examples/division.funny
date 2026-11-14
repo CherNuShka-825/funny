@@ -1,0 +1,8 @@
+f(n: int) returns r: int uses tmp: int {
+  tmp = 6 / n;
+  r = tmp + 0;
+}
+trap(n: int) returns r: int uses tmp: int {
+  tmp = 6 / n;
+  r = 5;
+}

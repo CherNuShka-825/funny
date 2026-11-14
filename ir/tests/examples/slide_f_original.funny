@@ -1,0 +1,7 @@
+function f(x) returns r {
+    let a = 2 * 3;
+    let b = a * 1;
+    r = x + a + b;
+    if (x > 0) { return r; }
+    return 0;
+}
