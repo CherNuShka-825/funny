@@ -1,0 +1,29 @@
+MODULE main
+VAR
+    state : {s0, s1, s2, s3};
+ASSIGN
+    init(state) := s0;
+    next(state) := case
+        state = s0 : {s1, s3};
+        state = s1 : s2;
+        state = s2 : s0;
+        state = s3 : s3;
+        TRUE : state;
+    esac;
+DEFINE
+    idle := state = s0;
+    req := state = s1;
+    ack := state = s2;
+    error := state = s3;
+
+LTLSPEC NAME p1 := G !error;
+
+LTLSPEC NAME p2 := G (idle -> X req);
+
+LTLSPEC NAME p3 := G (ack -> X idle);
+
+LTLSPEC NAME p4 := G (req -> F ack);
+
+CTLSPEC NAME p5 := EF ack;
+
+CTLSPEC NAME p6 := EF error;
