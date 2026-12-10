@@ -1,0 +1,4 @@
+main(n: int) requires n >= 0
+    returns r: int ensures r >= n {
+    r = n - 1;
+}
